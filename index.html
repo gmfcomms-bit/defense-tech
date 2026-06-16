@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+<title>Transatlantic Defense Tech Ecosystem</title>
+
+
+<style>
+:root{
+  --gmf-navy:#0D265F;
+  --gmf-cyan:#5C9EA6;
+}
+
+
+body{
+  margin:0;
+  font-family:Inter,system-ui,sans-serif;
+  background:#f7fafc;
+  color:#0D265F;
+}
+
+
+.gdt-module{
+  max-width:1200px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+
+.eyebrow{
+  text-transform:uppercase;
+  font-weight:700;
+  font-size:.8rem;
+}
+
+
+h1{
+  font-size:2.5rem;
+}
+
+
+.dek{
+  max-width:700px;
+  color:#555;
+}
+
+
+.shell{
+  display:grid;
+  grid-template-columns:1.5fr 1fr;
+  gap:24px;
+  margin-top:30px;
+}
+
+
+.viz{
+  background:linear-gradient(135deg,#0D265F,#5C9EA6);
+  border-radius:20px;
+  height:520px;
+  position:sticky;
+  top:20px;
+  overflow:hidden;
+}
+
+
+/* MAP */
+
+
+svg{
+  width:100%;
+  height:100%;
+}
+
+
+/* nodes */
+.node{
+  fill:white;
+  opacity:.9;
+}
+
+
+/* animated flow */
+.flow{
+  stroke:#fff;
+  stroke-width:2;
+  fill:none;
+  stroke-dasharray:6;
+  animation:dash 6s linear infinite;
+}
+
+
+@keyframes dash{
+  to{stroke-dashoffset:-200;}
+}
+
+
+/* CARDS */
+
+
+.steps{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+
+.card{
+  background:white;
+  padding:18px;
+  border-radius:16px;
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+  cursor:pointer;
+}
+
+
+.card.active{
+  border-left:6px solid var(--gmf-navy);
+}
+
+
+.stat{
+  font-size:2rem;
+  font-weight:800;
+}
+
+
+.tag{
+  font-size:.75rem;
+  color:#777;
+}
+
+
+@media(max-width:900px){
+  .shell{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+
+<body>
+
+
+<main class="gdt-module">
+
+
+<div class="eyebrow">Interactive graphic</div>
+
+
+<h1>A transatlantic defense tech ecosystem is already taking shape</h1>
+
+
+<p class="dek">
+Investment flows, contracts, cross-border partnerships, production footprints,
+and operational validation are linking the United States and Europe into a rapidly evolving defense tech ecosystem.
+</p>
+
+
+<section class="shell">
+
+
+<!-- ✅ REAL MAP (SIMPLIFIED BUT WORKING) -->
+<div class="viz">
+
+
+<svg viewBox="0 0 800 500">
+
+
+<!-- US -->
+<circle cx="200" cy="260" r="6" class="node"/>
+<text x="180" y="290" fill="white">US</text>
+
+
+<!-- EU -->
+<circle cx="560" cy="200" r="6" class="node"/>
+<text x="540" y="230" fill="white">EU</text>
+
+
+<!-- NATO -->
+<circle cx="520" cy="260" r="4" class="node"/>
+<text x="500" y="285" fill="white" font-size="12">NATO</text>
+
+
+<!-- FLOW -->
+<path d="M200 260 C350 120 450 120 560 200" class="flow"/>
+<path d="M560 200 C450 300 350 300 200 260" class="flow"/>
+
+
+</svg>
+
+
+</div>
+
+
+<!-- ✅ CARDS -->
+<div class="steps">
+
+
+<article class="card active">
+<div class="stat">$9B</div>
+<h2>Investment is scaling on both sides of the Atlantic.</h2>
+<p>
+European defense tech investment reached nearly $9 billion in 2025, with U.S. investors contributing over one-third (~$3B).
+U.S. startups raised $14.2 billion—nearly triple the previous year.
+</p>
+<span class="tag">Capital flows</span>
+</article>
+
+
+<article class="card">
+<div class="stat">6 + 17</div>
+<h2>U.S. firms are expanding into Europe.</h2>
+<p>
+Top U.S. startups secured 6 contracts with European governments and formed 17 cross-border partnerships.
+</p>
+<span class="tag">U.S. → Europe</span>
+</article>
+
+
+<article class="card">
+<div class="stat">8 + 1 + 17</div>
+<h2>European firms are entering the U.S. ecosystem.</h2>
+<p>
+European startups secured 8 U.S. contracts, 1 NATO contract, and formed 17 U.S. partnerships.
+</p>
+<span class="tag">Europe → U.S.</span>
+</article>
+
+
+<article class="card">
+<div class="stat">2 / 5</div>
+<h2>Production is crossing borders.</h2>
+<p>
+Two of the top five European defense tech startups have established U.S. production facilities.
+</p>
+<span class="tag">Industrial footprint</span>
+</article>
+
+
+<article class="card">
+<div class="stat">3 / 11</div>
+<h2>European firms are competing in U.S. defense programs.</h2>
+<p>
+Three of eleven top performers in the Pentagon’s Drone Dominance “Gauntlet” were European companies.
+</p>
+<span class="tag">Operational validation</span>
+</article>
+
+
+</div>
+</section>
+
+
+</main>
+
+
+<script>
+const cards=document.querySelectorAll('.card');
+cards.forEach(c=>{
+  c.addEventListener('click',()=>{
+    cards.forEach(x=>x.classList.remove('active'));
+    c.classList.add('active');
+  });
+});
+</script>
+
+
+</body>
+</html>
