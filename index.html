@@ -1,0 +1,194 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+<title>Deep Dive: Transatlantic Defense Tech Ecosystem</title>
+
+
+
+<style>
+body{
+  margin:0;
+  font-family:'Inter',system-ui,sans-serif;
+  background:#f4f7fb;
+  color:#0D265F;
+}
+
+.wrap{
+  max-width:900px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+h1{
+  font-size:2.2rem;
+  margin-bottom:10px;
+}
+
+.subtitle{
+  color:#555;
+  margin-bottom:40px;
+}
+
+/* BOXES */
+.boxes{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+.box{
+  background:white;
+  padding:22px;
+  border-radius:14px;
+  border-left:5px solid transparent;
+  transition:all .25s ease;
+  cursor:pointer;
+}
+
+.box:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+.box.active{
+  transform:scale(1.02);
+  box-shadow:0 12px 28px rgba(0,0,0,0.12);
+  border-left:5px solid #0D265F;
+}
+
+.box h2{
+  font-size:1.1rem;
+  margin-bottom:8px;
+}
+
+.box p{
+  font-size:0.95rem;
+  color:#444;
+  line-height:1.5;
+}
+
+/* SOURCE */
+.source{
+  margin-top:10px;
+  font-size:0.8rem;
+  color:#777;
+}
+
+.source a{
+  color:#5C9EA6;
+  text-decoration:none;
+}
+
+.source a:hover{
+  text-decoration:underline;
+}
+
+@media(max-width:700px){
+  h1{font-size:1.8rem;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+<h1>Deep Dive: A transatlantic defense tech ecosystem is already taking shape</h1>
+
+<p class="subtitle">
+The expansion of defense tech in the United States and Europe has created new transatlantic linkages.
+</p>
+
+<div class="boxes">
+
+<!-- BOX 1 -->
+<div class="box active">
+<h2>Capital Flows</h2>
+<p>
+In 2025, total investment in European defense tech companies reached nearly $9 billion, with US investors providing over 33% of the total, or roughly $3 billion.
+</p>
+<div class="source">
+Source:
+<a href="https://www.ft.com/content/a7efa8a2-ce31-465f-8577-467eec4b7e27" target="_blank" rel="noopener">
+Financial Times
+</a>
+</div>
+</div>
+
+<!-- BOX 2 -->
+<div class="box">
+<h2>US → Europe</h2>
+<p>
+The top five US defense tech startups have won a total of 6 contracts with European governments and formed 17 European teaming relationships.
+</p>
+<div class="source">
+Source: Top five as identified by 
+<a href="https://www.natsec100.org/" target="_blank" rel="noopener">NatSec100</a>. 
+Contracts and partnerships data compiled by GMF through multiple sources.
+</div>
+</div>
+
+<!-- BOX 3 -->
+<div class="box">
+<h2>Europe → US / NATO</h2>
+<p>
+The top five European defense tech startups have won a total of 8 contracts with the US government (plus 1 with NATO Allied Command Operations) and formed 17 US teaming relationships.
+</p>
+<div class="source">
+Source: Top five as identified by 
+<a href="https://www.fcf.de/resources/research/fcf-defensetech-venture-capital-report-2026" target="_blank" rel="noopener">
+FCF DefenseTech Report
+</a>. 
+Contracts and partnerships data compiled by GMF through multiple sources.
+</div>
+</div>
+
+<!-- BOX 4 -->
+<div class="box">
+<h2>Production Footprint</h2>
+<p>
+Of the top five European defense tech startups, two have established production facilities in the United States.
+</p>
+<div class="source">
+Source: Top five as identified by 
+<a href="https://www.fcf.de/resources/research/fcf-defensetech-venture-capital-report-2026" target="_blank" rel="noopener">
+FCF DefenseTech Report
+</a>. 
+Contracts and partnerships data compiled by GMF through multiple sources.
+</div>
+</div>
+
+<!-- BOX 5 -->
+<div class="box">
+<h2>Operational Validation</h2>
+<p>
+In the first Gauntlet challenge organized by the Pentagon’s Drone Dominance Program, the Top 11 performers selected to receive orders included two European and one transatlantic company.
+</p>
+<div class="source">
+Source:
+<a href="https://dronedominance.mil/leaderboard.html" target="_blank" rel="noopener">
+Drone Dominance Leaderboard
+</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<script>
+const boxes = document.querySelectorAll('.box');
+
+boxes.forEach(box=>{
+  box.addEventListener('click',()=>{
+    boxes.forEach(b=>b.classList.remove('active'));
+    box.classList.add('active');
+  });
+});
+</script>
+
+</body>
+</html>
